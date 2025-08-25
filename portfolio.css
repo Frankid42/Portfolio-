@@ -1,0 +1,468 @@
+/*root properties*/
+:root{
+    --primary-color: #191a19;
+    --secondary-color: #4392ed;
+    --gray-color:#2f0ae7;
+    --success-color:#060605;
+    --transition: all 0.3s ease;
+    --text-color:#f3eded;
+    
+}
+/* universal selctor*/
+* { margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+
+}
+
+/*body*/
+body{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.7;
+    color: var(--success-color);
+    background-color: var(--secondary-color);
+    transition: var(--primary-color);
+    
+
+}
+ /* nav bar */
+nav{
+ display: flex;
+ justify-content: space-around;
+ padding: 1.5rem 2rem;
+ background-color: var(--text-color);
+ color: var(--primary-color);
+ position: fixed;
+ width: 100%;
+ top: 0%;
+ z-index: 1000;
+ box-shadow: 0 2px 10px rgb(0, 0, 0, 0.1);
+ transition: var(--transition);
+}
+/*nav logo*/
+.logo{
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: var(--gray-color);
+
+
+}  
+/*nav link*/
+#nav-links{
+display: flex;
+gap: 2rem;
+align-items: center;
+
+} 
+
+/*nav-link*/
+#nav-links li a {
+    font-weight: 500;
+    padding: 0.5rem 0;
+    position: relative;
+    transition: var(--transition);
+}
+
+/*pesudo*/
+#nav-links li a:after {
+content: '';
+position: absolute;
+width: 0;
+height: 2px;
+background-color:var(--success-color);
+bottom: 0;
+left: 0;
+transition: var(--transition);
+}
+
+/*nav-link-hover*/
+#nav-links li a:hover:after,
+#nav-links li a.active:after{
+    width: 100%;
+}
+/*menu-toggle*/
+.menu-toggle{
+    display: none;
+    font-size: 1.5rem;
+    cursor: pointer;
+}
+
+/*a*/
+
+a{
+    text-decoration: none;
+    color: var(--secondary-color);
+}
+
+/*ul*/
+ul{
+    list-style: none;
+}
+
+/*heading*/
+
+/* group selector */
+h1,h2,h3 {
+    margin-bottom: 1rem;
+    line-height: 1.2;
+
+}
+h1{ 
+    font-size: 2.5rem;
+
+}
+h2{
+    font-size: 2rem;
+}
+h3{
+    font-size: 1rem;
+}
+p{
+    margin-bottom: 1rem;
+}
+
+/* container section */
+.container{
+    max-width: 1500px;
+    margin: 0 auto;
+    padding: 0 20px;
+ }
+ /* hero section */
+ .hero{
+    margin-top: 80px;
+    /* text-align: left; */
+    padding: 8rem 0;
+    background: linear-gradient(135deg, rgba(108, 80, 255, 0.1)0%, rgba(70, 50, 78, 0.2)100%);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 60px 10%;
+    gap: 50px
+
+}
+/* .hero img {
+    display: flex;
+    align-items: center;
+    width: 60%;
+    margin-top: none; 
+    height: 60%;
+    object-fit: cover;
+    position: flex;
+    right: 0;
+    top: o;
+} */
+ .hero-text{
+    flex: 1;
+    max-width: 50%;
+ }
+ .hero-text h1{
+    font-size: 48px;
+    margin-bottom: 10px;
+    color: var(--text-color);
+ }
+ 
+ .hero-text h2{
+    font-size: 28px;
+    margin-bottom: 20px;
+    color: var(--success-color);
+ }
+ .hero-text p{
+    font-size: 18px;
+    line-height: 1.6;
+    margin-bottom: 20px;
+    color: var(--text-color);
+
+ }
+ .hero-img{
+    flex: 1;
+    display: flex;
+    justify-content: center;
+ }
+ .hero-img img{
+    height: auto;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgb(0, 0, 0, 0.1);
+
+ }
+ .hero-text button{
+    padding: 12px 28px;
+    margin-right: 15px;
+    font-size: 16px;
+    font-weight: 600;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: 0.3 ease-in-out;
+    border: none;
+ }
+  /* edit of hire me button  */
+  .hero-text button:first-of-type{
+    background-color: #060605;
+    color: var(--text-color);
+  }
+  .hero-text button:first-of-type:hover{
+    background: var(--primary-color);
+  }
+  /* edit of download cv button */
+.hero-text button:last-of-type{
+    background-color: transparent;
+    border: 2px solid #ffffff;
+    color: var(--text-color);
+    
+}
+.hero-text button:last-of-type:hover{
+    background-color: var(--secondary-color);
+    color: #060605;
+}
+   /* end of hero section */
+
+   /* start of what i do */
+   section{
+    padding: 5rem 0;
+   }
+  .Work{
+    background-color: var(--text-color);
+    
+   }
+   .Work h2 {
+    text-align: center;
+    margin-bottom: 3rem;
+    color: var(--secondary-color);
+   }
+   .Work p{
+    text-align: center;
+    max-width: 800px;
+    margin: 0 auto 3rem;
+}
+ /* end of what i do  section */
+ 
+ .abtus{
+     display: grid;
+     grid-template-columns: repeat(auto-fit, minmax(250px, 1fr) );    
+     gap: 2rem;
+
+}
+/* Mobile section */
+.Mobile{
+    background-color: var(--success-color);
+    color: white;
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgb(0, 0, 0, 0.05);
+    transition: var(--transition);
+}
+.Mobile:hover{
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgb(0, 0, 0, 0.1);
+
+}
+.Mobile h3{
+    margin-bottom: 1rem;
+    color: white;
+    text-align: center;
+    font-size: 30px;
+}
+.decorate{
+    width: 50px;
+    height: 3px;
+    margin-top:1.5rem;
+    background-color: var(--text-color);
+}
+/* End of Mobile section */
+ /* starting of my project section */
+ section{
+    padding: 5rem 0;
+   }
+   .project{
+    background-color: var(--secondary-color);
+    margin-top: 5px;
+    text-align: center;
+    padding: 8rem 0;
+    background: linear-gradient(135deg, rgba(108, 80, 255, 0.1)0%, rgba(70, 50, 78, 0.2)100%);
+
+   }
+   .project h2{
+    
+    text-align: center;
+    margin-bottom: 3rem;
+    color: var(--success-color);
+}
+
+.ject{
+     display: grid;
+     grid-template-columns: repeat(auto-fit, minmax(250px, 1fr) );    
+     gap: 2rem;
+}
+.uiux{
+    background-color: var(--text-color);
+    color: rgb(0, 0, 0);
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgb(0, 0, 0, 0.05);
+    transition: var(--transition);
+}
+.uiux h3{
+    color: var(--secondary-color);
+}
+.uiux p{
+    font-size: 15px;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif
+
+}
+.ject button{
+    padding: 12px 28px;
+    margin-right: 15px;
+    font-size: 16px;
+    font-weight: 600;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: 0.3 ease-in-out;
+    border: none;
+}
+.ject button{
+    background-color: #060605;
+    color: var(--text-color);
+}
+.ject button:hover{
+    background-color: var(--secondary-color);
+    color: #060605;
+}
+ /* end of projct section */
+ /* start of education section */
+ .cta{
+    text-align: center;
+    color: #060605;
+ }
+    /* contact section */
+ .contact {
+  background-color: white;
+}
+
+
+.contact h2 {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.contact form {
+  max-width: 600px;
+  margin: 0 auto;
+  display: grid;
+  gap: 1rem;
+}
+
+.contact Form input,
+.contactForm textarea {
+  width: 100%;
+  padding: 1rem;
+  border: 3px solid #000000;
+  border-radius: 10px;
+  font-family: inherit;
+  transition: var(--transition);
+}
+
+
+
+
+.contactForm input:focus,
+.contactForm textarea:focus {
+  outline: none;
+  border-color: var(--primary-color);
+  box-shadow: 0 0 0 3px rgba(108, 99, 255, 0.2);
+}
+
+.btn{
+     padding: 12px 28px;
+    margin-right: 15px;
+    font-size: 16px;
+    font-weight: 600;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: 0.3 ease-in-out;
+    border: none;
+
+}
+.btn{
+     background-color: #060605;
+    color: var(--text-color);
+
+}
+.btn:hover{
+     background-color: var(--text-color);
+    color: var(--secondary-color)
+}
+
+/* Footer */
+.footer {
+  background-color: var(--dark-color);
+  color: var(--text-light);
+  padding: 3rem 0;
+}
+
+
+footer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.socials {
+  display: flex;
+  gap: 1.5rem;
+  margin-top: 1.5rem;
+  list-style: none;
+
+}
+
+.socials a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  background-color:var(--text-color);
+  border-radius: 50%;
+  transition: var(--transition);
+  
+  
+  
+}
+
+.socials a:hover {
+  background-color: var(--success-color);
+  transform: translateY(-3px);
+}
+
+.footer span {
+  text-align: center;
+  opacity: 0.8;
+}
+
+/* Responsive Design */
+@media (max-width: 992px) {
+  h1 {
+    font-size: 2.2rem;
+  }
+
+  h2 {
+    font-size: 1.8rem;
+  }
+
+  section {
+    padding: 4rem 0;
+  }
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+
+
+
+
+
+
+
+ 
